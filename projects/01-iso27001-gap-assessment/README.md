@@ -1,67 +1,66 @@
 # ISO 27001:2022 Gap Assessment
 
-**Status:** Completed — simulated project
+**Portfolio status:** Workpaper and documentation complete — simulated project  
+**Assessment period:** Q3 2026  
+**Reporting date for remediation tracking:** 19 December 2026
 
 ## What this project is
 
-I used a fictional SaaS company, **Northstar Cloud Services Pvt. Ltd.**, to practice an ISO 27001:2022 gap assessment.
+This project demonstrates a simulated ISO/IEC 27001:2022 Annex A gap assessment for **Northstar Cloud Services Pvt. Ltd.**, a fictional SaaS organization. It follows a GRC workpaper flow: define scope, map selected controls, evaluate synthetic evidence descriptions, record material gaps, assess risks, document findings and plan remediation.
 
-The idea was simple: take a set of security controls, look at what evidence should exist, compare it with the simulated current state, record the gaps and then turn those gaps into risks and remediation actions.
+> Northstar is fictional. All company details, evidence descriptions, findings, risk ratings, owners and dates are synthetic. This is portfolio practice, not a real client engagement, certification audit, legal opinion or statement of compliance.
 
-> Northstar is fictional. This is portfolio work only. It is not a certification audit, legal opinion or assessment of a real company.
+## Scope and limitations
 
-## Scope
+- 15 selected Annex A controls across governance, IAM, supplier security, cloud, vulnerability management, logging/monitoring, incident preparation, ICT continuity, awareness and cryptography.
+- The selection is illustrative and portfolio-defined; it is not a complete applicability assessment of all Annex A controls.
+- ISO/IEC 27001 Clauses 4–10 are not assessed as a complete set.
+- No formal Statement of Applicability is produced.
+- No real system access, interviews, observation, original system exports, independent technical testing or external assurance validation took place.
+- Cloud-provider physical controls are not directly tested.
 
-The assessment covers:
+This project does **not** establish ISO/IEC 27001 conformity, certification readiness or the compliance status of any real organization.
 
-- Information-security governance
-- Identity and access management
-- Cloud security
-- Vulnerability management
-- Logging and monitoring
-- Incident-response preparation
-- Business continuity / ICT readiness
-- Security awareness
-- Cryptography
-- Supplier security
+## Assessment results
 
-**Assessment period:** Q3 2026
+| Measure | Result |
+|---|---:|
+| Selected controls assessed | 15 |
+| Effective | 3 |
+| Partially Effective | 11 |
+| Not Evidenced | 1 |
+| Formal gaps | 12 |
+| Formal findings | 12 |
+| High findings | 10 |
+| Critical findings | 1 |
+| Medium findings | 1 |
+| Evidence index records | 15 |
+| Remediation actions | 15 |
 
-## What I worked on
+All 12 findings are shown as Open in the simulated workpaper. All 15 remediation actions are overdue against their original fictional target dates as of 19 December 2026. These statuses demonstrate tracking logic; they are not claims about a real organization or actual incidents.
 
-- Defined the assessment scope and assumptions
-- Mapped selected ISO 27001:2022 Annex A controls
-- Built a control matrix
-- Listed the evidence needed for each control
-- Recorded gaps where the simulated evidence was missing or incomplete
-- Built a risk register with inherent and residual risk
-- Created findings and remediation actions
-- Wrote a short management summary
+## Assessment and risk methodology
 
-## Assessment flow
+Control ratings distinguish material deficiencies from non-material improvement opportunities:
+- **Effective:** sufficient evidence demonstrates the control objective is achieved for the assessed scope; minor enhancements may still be recommended.
+- **Partially Effective:** the control exists, but material elements are incomplete or inconsistently evidenced/operated.
+- **Not Evidenced:** insufficient evidence is available to conclude whether the control is implemented.
 
-**Scope → Controls → Evidence → Gap → Risk → Finding → Remediation → Validation**
+Risk scoring is a portfolio-defined 5×5 model: likelihood × impact, with each scale rated 1–5. Rating bands are Low (1–4), Medium (5–9), High (10–16) and Critical (17–25). These are project assumptions, not ISO-prescribed thresholds.
 
-One thing I kept consistent throughout the project was the treatment of missing evidence: I did not assume a control was working just because a process was described. Missing or weak evidence was recorded as such.
+Inherent risk is assessed before considering control effects. Target residual risk is an estimate after planned treatment is fully implemented and validated; it is not the current residual risk while actions remain open. Finding risk ratings follow the linked risk's inherent rating.
 
-## Key results
+## Traceability
 
-The simulated assessment covered **15 controls** and produced **8 findings**.
+The workpaper links:
+**Control → Evidence → Gap (where material) → Risk → Finding (where material) → Remediation → Validation**
 
-The main issues were around:
-
-- Access review and offboarding evidence
-- Risk-based supplier due diligence
-- Cloud shared-responsibility ownership
-- Vulnerability remediation tracking
-- Recovery and restore testing
-- Logging coverage
-- Threat-intelligence review
+Effective controls with non-material improvement opportunities remain risk-linked improvement actions rather than automatically becoming formal findings.
 
 ## Files
 
 - [Excel workpaper](./ISO27001_Gap_Assessment_Northstar.xlsx)
-- [Scope](./scope.md)
+- [Scope and assumptions](./scope.md)
 - [Control Matrix](./control-matrix.csv)
 - [Gap Assessment](./gap-assessment.csv)
 - [Risk Register](./risk-register.csv)
@@ -70,12 +69,10 @@ The main issues were around:
 - [Remediation Plan](./remediation-plan.md)
 - [Executive Summary](./executive-summary.md)
 
-## Skills shown
+## Skills demonstrated
 
-**ISO 27001:2022 · Gap Assessment · Risk Assessment · Control Mapping · Evidence Review · Findings · Remediation · Audit Documentation · Management Reporting**
+ISO 27001:2022 Annex A mapping · GRC documentation · Evidence review · Control assessment · Risk scoring · Findings management · Remediation tracking · Management reporting · Excel
 
-## What I learned
+## Key learning
 
-The biggest takeaway for me was that GRC work is not just about knowing a framework. The difficult part is connecting a requirement to a control, then being able to show evidence that the control is actually being followed.
-
-> All facts, evidence and results in this project are fictional.
+GRC work requires more than mapping framework references. A defensible assessment connects each control conclusion to evidence, distinguishes material gaps from improvement opportunities, explains risk-rating assumptions and makes remediation traceable.
