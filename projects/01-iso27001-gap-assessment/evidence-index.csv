@@ -11,6 +11,6 @@ EV-009,CTRL-09,Training Completion Report,Security awareness completion,HR + Sec
 EV-010,CTRL-10,Vulnerability Scan Summary,Current vulnerability results,Vulnerability Owner,Q3 2026,Vulnerability platform,Current and traceable,Available,Ageing/exception tracking weak,G-07,R-10,F-07
 EV-011,CTRL-11,SIEM Coverage Sample,Log-source coverage and retention evidence,Security Operations,Q3 2026,SIEM,Complete and current,Partial,Coverage matrix needed,G-08,R-11,F-08
 EV-012,CTRL-12,Monitoring Escalation Procedure,Monitoring hours and escalation process,Security Operations,Q3 2026,SOC documentation,Approved/current,Partial,After-hours process needs clarification,G-11,R-12,F-11
-EV-013,CTRL-13,Encryption Configuration,Cloud encryption configuration evidence,Cloud Owner,Q3 2026,Cloud console export,Current and traceable,Partial,Key management documentation needs improvement,G-10,R-13,F-10
+EV-013,CTRL-13,Encryption Configuration,Cloud encryption configuration evidence,Cloud Owner,Q3 2026,Cloud console export,Current and traceable,Partial,Encryption configuration is evidenced; supporting key-management documentation is incomplete,G-10,R-13,F-10
 EV-014,CTRL-14,Change Tickets,Approved production change samples,IT Operations,Q3 2026,Ticketing system,Traceable and approved,Available,Emergency classification inconsistent,,R-14,
 EV-015,CTRL-15,Temporary Access Tickets,Time-bound audit access approvals,IAM Owner,Q3 2026,Identity/ticketing system,Expiry traceable,Partial,Expiry evidence inconsistent,G-12,R-15,F-12
