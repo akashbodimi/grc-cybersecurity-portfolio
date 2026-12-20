@@ -4,6 +4,7 @@ Open Risks,11,Risks with status Open
 In Progress Risks,4,Risks with status In Progress
 Closed Risks,0,Risks with status Closed
 Accepted Risks,0,Risks with status Accepted
+Monitoring Risks,0,Risks with status Monitoring
 High or Critical Inherent Risks,14,Risks with inherent score 10 or higher under the workbook rating scale
 High or Critical Residual Risks,0,Risks with residual score 10 or higher; residual scores are provisional because control effectiveness is Not Assessed
 Low Inherent Risks,0,Risks with inherent score 1-4
@@ -11,7 +12,7 @@ Moderate Inherent Risks,1,Risks with inherent score 5-9
 High Inherent Risks,11,Risks with inherent score 10-16
 Critical Inherent Risks,3,Risks with inherent score 17-25
 Overdue Risk Actions,15,Snapshot as of 2026-12-20; all 15 active risks have original target dates before the reporting date and no revised target dates recorded
-Average Inherent Risk,14.07,Average of 15 simulated inherent risk scores
+Average Inherent Risk,14.47,Average of 15 simulated inherent risk scores (total 217 divided by 15)
 Average Residual Risk,6.40,Average of 15 simulated residual risk scores; provisional pending evidence validation
 Mitigate Treatment,15,All risks currently have Treatment set to Mitigate
 Evidence Records Reviewed,0,No evidence records are marked Reviewed - Satisfactory or Reviewed - Gap Identified
