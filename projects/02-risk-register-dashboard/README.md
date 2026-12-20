@@ -1,50 +1,74 @@
 # Cyber Risk Register & Dashboard
 
-**Status:** Completed — simulated project
+**Status:** Completed — simulated portfolio project  
+**Assessment period:** Q3 2026  
+**Reporting snapshot:** 20 December 2026
 
-## What this project is
+## Project overview
 
-This project is a simple example of how I would maintain a cybersecurity risk register and report the important items to management.
+This project demonstrates a structured approach to identifying, scoring, treating and monitoring cybersecurity and technology risks. The organization, **Northstar Cloud Services Pvt. Ltd.**, is fictional. The workbook contains 15 simulated risks across security and technology domains.
 
-I used **Northstar Cloud Services Pvt. Ltd.**, a fictional B2B SaaS company, and created 15 sample risks covering common technology and security areas.
+## What the project includes
 
-## What I worked on
+- A 15-risk register with risk statements, accountable owners and target dates
+- Inherent and residual risk scoring using a 1–5 likelihood and impact scale
+- Risk treatment actions and supporting functions
+- Formula-driven overdue indicators and management reporting
+- A dashboard with risk ratings, treatment status, category distribution and management-attention views
+- A KRI definitions sheet with measurement formulas, proposed thresholds, monitoring frequencies, owners and escalation actions
+- Risk acceptance and exception-governance fields
+- An evidence register linked to each risk
+- Data validation and data-quality controls
 
-- Identified security and technology risks
-- Assigned owners and due dates
-- Scored likelihood and impact on a 1–5 scale
-- Calculated inherent and residual risk
-- Recorded treatment decisions and actions
-- Added basic KRIs/KPIs
-- Built an Excel dashboard
-- Added an evidence index and methodology
-
-## Risk scoring
+## Risk scoring methodology
 
 **Risk score = Likelihood × Impact**
 
-- 1–7: Low
-- 8–14: Medium
-- 15–25: High
+| Score | Rating | General treatment guidance |
+|---:|---|---|
+| 1–4 | Low | Monitor or address through normal operations |
+| 5–9 | Moderate | Treatment plan recommended |
+| 10–16 | High | Prioritized treatment and management visibility |
+| 17–25 | Critical | Immediate attention and escalation |
 
-The register keeps **inherent risk** separate from **residual risk** so it is clear what changes after treatment.
+The scoring scale is an illustrative portfolio assumption, not an approved organizational risk appetite. A real organization should apply its formally approved methodology and escalation criteria.
+
+### Inherent and residual risk
+
+- **Inherent risk** is likelihood × impact before considering treatment.
+- **Residual risk** is the remaining likelihood × impact after considering controls.
+- Control effectiveness is marked **Not Assessed** for all 15 risks because supporting evidence has not been supplied. Residual scores are therefore provisional and must be validated before being relied on.
+- Planned or incomplete controls should not be treated as effective when determining residual risk.
+
+## Portfolio snapshot
+
+At the workbook's reporting snapshot of **20 December 2026**:
+
+- 15 total risks: 11 Open and 4 In Progress
+- 14 risks rated High or Critical on the inherent scale (score 10 or above)
+- 0 risks rated High or Critical on the residual scale (score 10 or above); residual scores remain provisional
+- 15 overdue risk actions based on the effective target dates and current statuses
+- 15 evidence-register placeholders marked **Not Provided**
+- No risk is recorded as formally accepted; acceptance fields are blank
+
+These are scenario-derived register values, not actual operational measurements or evidence of completed remediation.
 
 ## Key risk areas
 
-The sample register covers:
+IAM · Vulnerability Management · Cloud Security · Logging & Monitoring · Third-Party Risk · Data Protection · Business Continuity · Endpoint Security · Change Management · Incident Response · Security Awareness · Asset Management · Backup & Recovery · Access Governance · Policy & Governance
 
-**IAM · Vulnerability Management · Logging · Third-Party Risk · Data Protection · Business Continuity · Incident Response · Endpoint Security · Backup/Recovery**
+## Project files
 
-## Files
+- [Excel risk register and dashboard](./Cyber_Risk_Register_Dashboard_Northstar.xlsx)
+- [Risk register CSV](./risk-register.csv)
+- [Risk methodology](./risk-methodology.md)
+- [Dashboard metrics CSV](./risk-dashboard-metrics.csv)
+- [Executive summary](./executive-summary.md)
 
-- [Excel dashboard](./Cyber_Risk_Register_Dashboard_Northstar.xlsx)
-- [Risk Register](./risk-register.csv)
-- [Risk Methodology](./risk-methodology.md)
-- [Dashboard Metrics](./risk-dashboard-metrics.csv)
-- [Executive Summary](./executive-summary.md)
+The Excel workbook also contains the **KRI Definitions** and **Evidence Register** worksheets.
 
-## Skills shown
+## Skills demonstrated
 
-**Risk Identification · Risk Scoring · Risk Treatment · Residual Risk · KRI/KPI Reporting · Excel · GRC Documentation**
+**Risk Identification · Risk Statements · Likelihood and Impact Scoring · Inherent and Residual Risk · Risk Treatment · KRI Design · Management Reporting · Excel · Evidence Traceability · GRC Documentation**
 
-> This is simulated portfolio work. It does not represent a real risk assessment or production/client experience.
+> This is simulated portfolio work. It does not represent a real risk assessment, client engagement, production environment or operational security performance.
