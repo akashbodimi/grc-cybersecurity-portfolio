@@ -14,10 +14,10 @@ The company is **Northstar Cloud Services Pvt. Ltd.** and the vendor is **BluePe
 - Rated vendor criticality and inherent risk
 - Built a security questionnaire
 - Reviewed sample evidence
-- Recorded evidence gaps
+- Recorded evidence gaps and follow-up dispositions
 - Created vendor findings
 - Added remediation actions
-- Calculated residual risk
+- Documented the residual-risk methodology and validation requirements
 - Wrote a vendor risk decision memo
 
 ## Assessment flow
@@ -28,7 +28,9 @@ The company is **Northstar Cloud Services Pvt. Ltd.** and the vendor is **BluePe
 
 The simulated vendor was rated **23/25 (Critical)** for inherent risk because it has production integration, operational dependency and access to security-related data.
 
-After considering the available evidence and open findings, the simulated residual risk was **18/25 (High)**.
+The previously recorded residual score is **18/25 (High)**. It is marked provisional until all five post-control factor scores and evidence-linked rationales are documented in accordance with the methodology.
+
+The questionnaire has 25 questions and the evidence index contains 14 records. Five formal findings are open; two further partial responses are tracked as evidence follow-ups.
 
 ## Files
 
