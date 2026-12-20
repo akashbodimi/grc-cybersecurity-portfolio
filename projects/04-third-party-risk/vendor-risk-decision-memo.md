@@ -17,6 +17,7 @@ The vendor scored **23/25 (Critical)** before considering control evidence.
 | Business Criticality | 5 | Monitoring availability affects incident detection and response |
 | Regulatory Exposure | 4 | Contractual and privacy obligations may apply |
 | Concentration / Dependency | 4 | Material operational dependency once integrated |
+| **Total** | **23** | **Critical** |
 
 ## Due Diligence Outcome
 
@@ -32,19 +33,30 @@ Five formal findings remain open:
 
 Two further partial questionnaire responses — key management and fourth-party risk — remain tracked as evidence follow-ups rather than formal findings. They should be escalated if follow-up evidence is not supplied or identifies a material weakness.
 
-Two findings are treated as high-risk for this simulation: privileged administrative MFA evidence and secure deletion assurance. The retention gap is separately tracked as a medium-risk finding.
+## Residual Risk Assessment
 
-## Residual Risk
+Residual risk has been reassessed using the same five factors as the inherent assessment. The workbook's **Residual Scoring** sheet records the control/evidence considered, reviewer conclusion and rationale for each factor.
 
-The previously recorded residual assessment is **18/25 — High**. This score is provisional: the methodology requires five post-control factor scores and evidence-linked rationales, which have not yet been documented. The score should not be presented as a fully validated residual assessment until that support is added.
+| Factor | Inherent | Post-control | Rationale |
+|---|---:|---:|---|
+| Data Sensitivity | 5 | 5 | Data sensitivity remains unchanged; encryption and contractual safeguards do not change the sensitivity classification. |
+| Access / Integration | 5 | 5 | Production integration and administrative paths remain; admin MFA configuration evidence is incomplete. |
+| Business Criticality | 5 | 5 | IR and BCP/DR evidence supports preparedness but does not change the business impact of losing the monitoring service. |
+| Regulatory Exposure | 4 | 4 | DPA and assurance evidence support baseline governance, but retention, deletion and subprocessor gaps remain. |
+| Concentration / Dependency | 4 | 4 | No tested exit, replacement or concentration-mitigation evidence supports a reduction. |
+| **Total** | **23** | **23** | **Critical** |
+
+No factor reduction is supported by the current evidence. The previous 18/25 residual score was produced by a blanket deduction and has been withdrawn. The revised **23/25 — Critical** score is the evidence-supported result under the documented scoring methodology.
+
+Residual scores for the other vendors remain pending because their factor-level post-control assessments have not been documented. No automatic deductions are applied to them.
 
 ## Portfolio Decision
 
-**Conditional approval with restrictions.**
+**Restricted sandbox evaluation only; no production onboarding or processing.**
 
-The simulated recommendation is to allow onboarding activities and limited non-production integration while requiring remediation of the two high-priority items before unrestricted production access or processing is enabled. The retention gap and medium-risk assurance and subprocessor findings remain subject to their documented remediation targets.
+The simulated recommendation is to permit limited sandbox testing only where synthetic data is used and there is no production connectivity, privileged production access or real customer-data processing. Production access and processing remain prohibited until critical risk treatment is completed and explicit authorized approval is documented.
 
-This is a portfolio exercise demonstrating how a TPRM decision can be tied to evidence and remediation rather than questionnaire completion alone.
+This restriction is consistent with the Critical-risk decision guidance in the methodology. It avoids describing the vendor as approved for production while the critical residual risk remains unresolved.
 
 ## Required Conditions
 
@@ -53,7 +65,8 @@ This is a portfolio exercise demonstrating how a TPRM decision can be tied to ev
 3. Obtain defined retention periods for Northstar data by relevant data category.
 4. Close medium-risk assurance and subprocessor governance items within the remediation target dates.
 5. Resolve the key-management and fourth-party evidence follow-ups, or document a risk-based disposition if evidence remains unavailable.
-6. Reassess residual risk after remediation evidence is validated.
+6. Reassess all five residual factors after remediation evidence is validated.
+7. Obtain documented approval from the authorized risk owner before enabling production access or real customer-data processing.
 
 ## Ongoing Monitoring
 
