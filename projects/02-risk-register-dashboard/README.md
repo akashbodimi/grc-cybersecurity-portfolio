@@ -10,12 +10,12 @@ This project demonstrates a structured approach to identifying, scoring, treatin
 
 ## What the project includes
 
-- A 15-risk register with risk statements, accountable owners and target dates
+- A 15-risk register with risk statements, accountable owners, original/revised target dates and overdue status
 - Inherent and residual risk scoring using a 1–5 likelihood and impact scale
-- Risk treatment actions and supporting functions
+- Risk treatment actions, supporting functions, and risk-acceptance / exception fields
 - Formula-driven overdue indicators and management reporting
 - A dashboard with risk ratings, treatment status, category distribution and management-attention views
-- A KRI definitions sheet with measurement formulas, proposed thresholds, monitoring frequencies, owners and escalation actions
+- A KRI definitions sheet with measurement formulas, proposed thresholds, monitoring frequencies, owners, escalation actions, denominator handling and illustrative measurement sources
 - Risk acceptance and exception-governance fields
 - An evidence register linked to each risk
 - Data validation and data-quality controls
@@ -36,9 +36,10 @@ The scoring scale is an illustrative portfolio assumption, not an approved organ
 ### Inherent and residual risk
 
 - **Inherent risk** is likelihood × impact before considering treatment.
-- **Residual risk** is the remaining likelihood × impact after considering controls.
+- **Residual risk** is the remaining likelihood × impact after considering implemented controls whose design and operating effectiveness are supported by evidence.
 - Control effectiveness is marked **Not Assessed** for all 15 risks because supporting evidence has not been supplied. Residual scores are therefore provisional and must be validated before being relied on.
-- Planned or incomplete controls should not be treated as effective when determining residual risk.
+- Planned or incomplete controls must not reduce residual risk.
+- Percentage-based KRIs report **N/A** when the denominator is zero; no Green/Amber/Red rating is assigned in that case. The KRI Definitions worksheet also lists illustrative measurement sources that must be confirmed before operational use.
 
 ## Portfolio snapshot
 
