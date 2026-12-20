@@ -17,7 +17,7 @@ The company is **Northstar Cloud Services Pvt. Ltd.** and the vendor is **BluePe
 - Recorded evidence gaps and follow-up dispositions
 - Created vendor findings
 - Added remediation actions
-- Documented the residual-risk methodology and validation requirements
+- Documented factor-level residual-risk scoring with evidence-linked rationales
 - Wrote a vendor risk decision memo
 
 ## Assessment flow
@@ -28,9 +28,13 @@ The company is **Northstar Cloud Services Pvt. Ltd.** and the vendor is **BluePe
 
 The simulated vendor was rated **23/25 (Critical)** for inherent risk because it has production integration, operational dependency and access to security-related data.
 
-The previously recorded residual score is **18/25 (High)**. It is marked provisional until all five post-control factor scores and evidence-linked rationales are documented in accordance with the methodology.
+Its factor-level residual assessment is also **23/25 (Critical)**. The current evidence does not support reducing any of the five exposure factors. The previous 18/25 score based on a blanket deduction has been withdrawn.
+
+BluePeak is restricted to sandbox testing with synthetic data and no production connectivity. Production access and real customer-data processing require risk treatment and explicit authorized approval.
 
 The questionnaire has 25 questions and the evidence index contains 14 records. Five formal findings are open; two further partial responses are tracked as evidence follow-ups.
+
+Residual scores for the other vendors are pending factor-level assessment rather than being automatically reduced.
 
 ## Files
 
