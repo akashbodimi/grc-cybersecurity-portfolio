@@ -1,44 +1,67 @@
 # Executive Summary — ITGC Control Testing
 
-**Company:** Northstar Cloud Services Pvt. Ltd. (fictional)  
-**Period:** Q3 2026  
-**Type:** Simulated ITGC testing
+**Organization:** Northstar Cloud Services Pvt. Ltd. (fictional)  
+**Assessment period:** Q3 2026  
+**Assessment type:** Simulated internal ITGC assessment  
+**Reporting snapshot:** 20 December 2026  
 
-## What I tested
+## Executive overview
 
-I tested 10 controls across:
+This portfolio exercise evaluates 12 IT General Controls across logical access, privileged access, change management, backup and recovery, IT operations, authentication, access-population reconciliation and CI/CD deployment traceability. Each control has a Test of Design (ToD) and Test of Effectiveness (ToE) procedure, resulting in 24 documented test procedures.
 
-- Access management
-- Change management
-- IT operations
-
-The testing used both **Test of Design (ToD)** and **Test of Effectiveness (ToE)**, with sample transactions and simulated evidence.
+All control areas have both ToD and ToE procedures documented. Control-level conclusions are derived from the two procedure results: a control fails if either procedure fails and passes only when both procedures pass.
 
 ## Results
 
-There were **4 findings**:
+### Control-level results
 
-| Severity | Count | Main issue |
-|---|---:|---|
-| High | 1 | Restore testing evidence |
-| Medium | 2 | Privileged access review; emergency change review |
-| Low | 1 | Access-review evidence retention |
+| Result | Controls |
+|---|---:|
+| Pass | 8 |
+| Fail | 4 |
+| Total in scope | 12 |
 
-Seven of the ten controls did not have a direct control exception in the sample. Three controls had ToE exceptions, and there was one additional documentation/evidence finding.
+### Test-procedure results
 
-## What I noticed
+| Result | Procedures |
+|---|---:|
+| Pass | 19 |
+| Fail | 5 |
+| Total procedures | 24 |
 
-The biggest issue was not that the processes were missing. In most cases, the process existed but the evidence trail or follow-up needed to be tighter.
+### Findings by severity
 
-For example:
+| Severity | Findings |
+|---|---:|
+| High | 2 |
+| Medium | 2 |
+| Total | 4 |
 
-- Privileged access review did not clearly cover the complete account population.
-- One emergency change was reviewed later than the simulated target.
-- One critical system did not have complete restore-test evidence.
-- One access review approval was stored outside the normal evidence repository.
+## Key findings
 
-## Next step
+| Finding | Control | Severity | Observation |
+|---|---|---|---|
+| FND-01 | ITGC-02 — Periodic access review | High | Two stale permissions remained open beyond the remediation target date. |
+| FND-02 | ITGC-04 — Privileged access | High | One privileged account lacked current review evidence. |
+| FND-03 | ITGC-06 — Emergency change | Medium | One emergency change lacked documented post-implementation review evidence. |
+| FND-04 | ITGC-10 — Segregation of Duties | Medium | The SoD exception lifecycle lacked complete approval, compensating-control, expiry and escalation requirements; two sampled conflicts lacked complete exception evidence. |
 
-Remediation should be followed by evidence review and retesting before the findings are closed.
+## Remediation position
 
-> This is fictional portfolio work, not a real audit or external assurance report.
+Four remediation actions are linked to the four findings. As of 20 December 2026, all four target dates have passed and all four actions remain unvalidated. ACT-01 is recorded as In Progress and is overdue; ACT-02 through ACT-04 are overdue. No action is represented as closed. The workbook retains the original target dates and calculates current overdue status dynamically.
+
+Closure requires implementation evidence and independent validation or retesting against the stated success criteria.
+
+## Evidence and methodology
+
+Evidence items EV-01 through EV-12 are mapped to the 24 test procedures. Evidence quality and assessment fields distinguish complete/sufficient support from incomplete evidence or exceptions. Sampling includes random, judgmental, full-population and risk-based approaches, selected according to the nature of the control and the illustrative population.
+
+## Management focus
+
+1. Resolve and formally disposition overdue access-review exceptions.
+2. Restore complete privileged-access review evidence and reviewer attestation.
+3. Enforce and evidence emergency-change post-implementation reviews.
+4. Establish a complete SoD exception lifecycle with approval, compensating controls, expiry and escalation.
+5. Require independent validation before remediation closure.
+
+> **Portfolio disclaimer:** Northstar Cloud Services Pvt. Ltd. is fictional. Populations, samples, identifiers, evidence extracts, control outcomes and findings are synthetic and created solely for educational and portfolio demonstration. This is not a real audit, client engagement, assurance opinion or certification assessment.
