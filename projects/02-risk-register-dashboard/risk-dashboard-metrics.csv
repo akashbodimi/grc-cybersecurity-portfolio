@@ -1,14 +1,23 @@
 Metric,Value,Definition
 Total Risks,15,Total risks recorded in the simulated register
-High Inherent Risks,5,Risks with inherent score 15 or higher
-Medium Inherent Risks,10,Risks with inherent score 8-14
-Low Inherent Risks,0,Risks with inherent score 1-7
-Open Risks,12,Risks whose status is Open or In Progress
-In Progress Risks,4,Risks currently being treated
-Overdue Risk Actions,0,Illustrative count based on target dates in the portfolio scenario
-Average Inherent Risk,14.07,Average of simulated inherent risk scores
-Average Residual Risk,6.40,Average of simulated residual risk scores
-Privileged Access KRI,Example,Privileged accounts without recent review
-Vulnerability KRI,Example,Critical vulnerabilities past SLA
-Vendor KRI,Example,Critical vendors with overdue review
-Backup KRI,Example,Successful restore-test rate
+Open Risks,11,Risks with status Open
+In Progress Risks,4,Risks with status In Progress
+Closed Risks,0,Risks with status Closed
+Accepted Risks,0,Risks with status Accepted
+High or Critical Inherent Risks,14,Risks with inherent score 10 or higher under the workbook rating scale
+High or Critical Residual Risks,0,Risks with residual score 10 or higher; residual scores are provisional because control effectiveness is Not Assessed
+Low Inherent Risks,0,Risks with inherent score 1-4
+Moderate Inherent Risks,1,Risks with inherent score 5-9
+High Inherent Risks,11,Risks with inherent score 10-16
+Critical Inherent Risks,3,Risks with inherent score 17-25
+Overdue Risk Actions,15,Snapshot as of 2026-12-20; all 15 active risks have original target dates before the reporting date and no revised target dates recorded
+Average Inherent Risk,14.07,Average of 15 simulated inherent risk scores
+Average Residual Risk,6.40,Average of 15 simulated residual risk scores; provisional pending evidence validation
+Mitigate Treatment,15,All risks currently have Treatment set to Mitigate
+Evidence Records Reviewed,0,No evidence records are marked Reviewed - Satisfactory or Reviewed - Gap Identified
+Evidence Records Not Provided,15,One placeholder per risk; evidence has not been supplied
+Accepted Risks with Approval,0,No formal acceptance decisions or approval details were supplied
+Privileged Access KRI,Not measured,Definition and proposed thresholds are in the KRI Definitions worksheet; no actual reading supplied
+Vulnerability KRI,Not measured,Definition and proposed thresholds are in the KRI Definitions worksheet; no actual reading supplied
+Vendor KRI,Not measured,Definition and proposed thresholds are in the KRI Definitions worksheet; no actual reading supplied
+Backup KRI,Not measured,Definition and proposed thresholds are in the KRI Definitions worksheet; no actual reading supplied
