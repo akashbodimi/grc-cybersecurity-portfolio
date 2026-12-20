@@ -1,29 +1,39 @@
 # IAM Governance & Access Review
 
-**Status:** Completed — simulated project
+**Status:** Completed — simulated portfolio project  
+**Assessment period:** Q3 2026  
+**Organization:** Northstar Cloud Services Pvt. Ltd. (fictional)
 
-## What this project is
+## Project overview
 
-This project is a practical IAM governance exercise using a fictional SaaS company.
+This project demonstrates a sample IAM governance assessment covering identity lifecycle, periodic access recertification, privileged access, authentication, least privilege, service accounts and segregation of duties.
 
-I focused on the parts of IAM that usually matter in a GRC or IT audit review: who has access, why they have it, who approved it, whether it is reviewed and whether conflicting access exists.
+The workpaper uses fictional users, systems, approvals and evidence records. It is an educational portfolio exercise, not a production IAM implementation or independent audit opinion.
 
-## What I worked on
+## Assessment scope
 
-- Built an RBAC role matrix
-- Reviewed joiner / mover / leaver activity
-- Looked at privileged accounts
-- Reviewed MFA governance
-- Performed a sample access recertification
-- Checked segregation-of-duties conflicts
-- Indexed supporting evidence
-- Logged findings and remediation actions
+- 8 IAM governance controls
+- 12 user-access records across CRM, ITSM and Finance
+- 9 joiner / mover / leaver events
+- 8 privileged accounts
+- 5 SoD role combinations
+- Evidence indexing, findings and remediation tracking
+
+## Key results
+
+- 3 periodic access-review exceptions
+- 1 JML timing exception
+- 1 privileged-account MFA exception
+- 3 open SoD conflicts; 1 additional conflict is recorded as mitigated and 1 role combination is compatible
+- 5 findings: 2 High and 3 Medium
+
+The access-review exceptions include two removal decisions awaiting closure evidence and one Finance role conflict linked to SOD-001.
 
 ## Assessment flow
 
-**Role Model → JML → Access Request → Provisioning → Periodic Review → Privileged Review → SoD → Remediation → Validation**
+**Control Design → RBAC / Least Privilege → JML → Access Recertification → Privileged Access → MFA → SoD → Evidence → Findings → Remediation → Revalidation**
 
-## Files
+## Project files
 
 - [Excel workpaper](./IAM_Governance_Access_Review_Northstar.xlsx)
 - [IAM Methodology](./iam-methodology.md)
@@ -36,8 +46,8 @@ I focused on the parts of IAM that usually matter in a GRC or IT audit review: w
 - [Executive Summary](./executive-summary.md)
 - [Sources](./sources.md)
 
-## Skills shown
+## Skills demonstrated
 
-**IAM Governance · RBAC · Least Privilege · JML · Access Recertification · Privileged Access · MFA · SoD · Evidence Review · Remediation**
+**IAM Governance · RBAC · Least Privilege · Joiner/Mover/Leaver · Access Recertification · Privileged Access · MFA · Segregation of Duties · Evidence Traceability · Findings · Remediation**
 
-> All accounts, access decisions and evidence are fictional. This is a portfolio exercise, not production IAM administration.
+> All identities, access decisions, events and evidence are fictional. No real user or organizational data is included.
