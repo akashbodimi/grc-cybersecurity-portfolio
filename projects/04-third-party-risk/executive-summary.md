@@ -11,15 +11,15 @@ I took the vendor through a simple TPRM process:
 
 **Intake → Risk Rating → Questionnaire → Evidence Review → Findings → Remediation → Residual Risk**
 
-The questionnaire contains 25 questions. The evidence index and review now contain 14 evidence records, including follow-ups for key management and fourth-party risk.
+The questionnaire contains 25 questions. The evidence index and review contain 14 evidence records, including follow-ups for key management and fourth-party risk.
 
 ## Risk result
 
 BluePeak scored **23/25 (Critical)** for inherent risk.
 
-The main reasons were its production integration, operational importance and the type of security data involved.
+The factor-level residual assessment also scores **23/25 (Critical)**. The workbook records all five post-control factor scores and explains why the available evidence does not support a reduction. The earlier 18/25 score was based on a blanket deduction and has been withdrawn.
 
-The previously recorded residual score is **18/25 (High)**. Under the documented methodology, this score remains provisional until the five post-control factor scores and supporting evidence rationales are recorded.
+Residual scores for the other three vendors remain pending until their factor-level assessments are documented.
 
 ## Findings
 
@@ -37,8 +37,10 @@ Two additional partial questionnaire responses — key management and fourth-par
 
 ## What I would require
 
-In this exercise I would keep the vendor under **conditional approval** until the two high-priority findings are addressed and the evidence is checked again. Retention requirements and the medium-priority findings also remain subject to their remediation targets.
+BluePeak remains **restricted from production onboarding and processing** while residual risk is Critical. Limited sandbox testing may occur only with synthetic data and without production connectivity or privileged production access.
 
-The main lesson here is that a completed questionnaire is not enough. I need evidence that supports the answers and a way to track the gaps until they are closed.
+Production use requires completion of critical risk treatment, validation of remediation evidence, reassessment of all five residual factors and explicit approval by the authorized risk owner.
+
+The main lesson here is that residual risk must be based on evidence-linked factor reassessment, not a blanket score reduction.
 
 > All vendors, evidence, scores and decisions are fictional.
