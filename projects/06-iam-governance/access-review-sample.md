@@ -1,30 +1,34 @@
 # Sample Workpaper — Periodic Access Review
 
-> Simulated portfolio work. No real user accounts or organizational data are used.
+> Simulated Q3 2026 portfolio assessment. All identities and evidence are fictional.
 
 ## Objective
 
-Determine whether sampled application access was reviewed by an authorized owner and whether retain/remove decisions were supported by evidence.
+Determine whether sampled application access was reviewed by an authorized owner, whether retain/remove decisions were documented, and whether exceptions were followed through to evidence-backed closure.
 
 ## Population
 
-12 simulated user-access records across CRM, ITSM and Finance.
+12 user-access records across CRM, ITSM and Finance.
 
-## Test Procedure
+## Test procedure
 
 1. Confirm the population source and review period.
-2. Confirm each user has an identifiable role.
-3. Verify owner decision.
-4. Trace removal/modification decisions to evidence.
-5. Record exceptions requiring follow-up validation.
+2. Confirm each sampled user and assigned role.
+3. Verify the application owner's decision.
+4. Trace removal or modification decisions to supporting evidence.
+5. Identify role conflicts and exceptions requiring follow-up validation.
 
 ## Results
 
-10 samples were retained without exception. Two samples resulted in exceptions:
+- **9 records:** Retain / Pass.
+- **3 records:** Exception.
 
-- **AR-005:** Finance AP access marked for removal; closure evidence pending.
-- **AR-010:** CRM access no longer required after role change; removal validation pending.
+| Review ID | User | System | Result | Observation |
+|---|---|---|---|---|
+| AR-005 | U-1005 | Finance | Exception | AP access marked for removal; closure evidence pending. |
+| AR-006 | U-1006 | Finance | Exception | AP User + Payment Approver combination conflicts with SOD-001; remove payment-approval role and validate independent approval. |
+| AR-010 | U-1010 | CRM | Exception | Access marked for removal after role change; removal validation pending. |
 
 ## Conclusion
 
-The simulated control operated with exceptions requiring closure evidence. The review process exists, but exception closure should be tracked to verified completion rather than ending at the owner decision.
+The sample shows that periodic review decisions were recorded, but three exceptions require follow-through. Owner decisions alone are not sufficient closure evidence. The removal or role-change action should be supported by a timestamped IAM record and independently validated before the related finding is closed.
