@@ -22,7 +22,7 @@ The workbook's reporting snapshot is 20 December 2026.
 | In Progress | 4 |
 | High or Critical inherent risks (score ≥10) | 14 |
 | High or Critical residual risks (score ≥10) | 0 |
-| Average inherent score | 14.07 |
+| Average inherent score | 14.47 |
 | Average residual score | 6.40 |
 | Overdue risk actions | 15 |
 | Evidence records marked reviewed | 0 |
@@ -46,7 +46,7 @@ The Excel workbook includes:
 - Risk status, treatment and category summaries
 - Overdue action tracking using revised target dates when populated, otherwise original target dates
 - A management-attention view for risks with inherent scores of 15 or above
-- KRI definitions, measurement formulas, proposed Green/Amber/Red thresholds, owners and escalation actions
+- KRI definitions, measurement formulas, proposed Green/Amber/Red thresholds, owners, escalation actions, zero-denominator handling and illustrative measurement sources
 - Risk acceptance and exception-governance fields
 - An evidence register with one placeholder linked to each risk
 
