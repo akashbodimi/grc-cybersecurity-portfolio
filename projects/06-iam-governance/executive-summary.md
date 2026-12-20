@@ -2,38 +2,42 @@
 
 **Company:** Northstar Cloud Services Pvt. Ltd. (fictional)  
 **Period:** Q3 2026  
-**Type:** Simulated IAM review
+**Type:** Simulated IAM governance assessment
 
-## What I checked
+## Objective and scope
 
-I looked at the main IAM governance areas:
+Assess whether selected identity and access governance controls are designed and operating as expected, using simulated access reviews, JML testing, privileged-access review and SoD analysis.
 
-- RBAC and least privilege
-- Joiner / mover / leaver activity
-- Periodic access review
-- Privileged accounts
-- MFA
-- Segregation of Duties
-
-The sample included 12 user-access records, 9 JML events, 8 privileged accounts and 5 SoD conflicts.
+The assessment covered 8 IAM controls, 12 user-access records, 9 JML events, 8 privileged accounts and 5 SoD role combinations.
 
 ## Results
 
-There were **4 findings**:
+| Measure | Result |
+|---|---:|
+| Controls in scope | 8 |
+| Access review exceptions | 3 |
+| JML exceptions | 1 |
+| Privileged access exceptions | 1 |
+| Open SoD conflicts | 3 |
+| Findings | 5 |
+| High-severity findings | 2 |
 
-- 2 High: privileged MFA exception and Finance SoD conflict
-- 2 Medium: JML timing and access-removal validation
+The three access-review exceptions comprise two access-removal decisions awaiting closure evidence (AR-005 and AR-010) and one Finance role conflict (AR-006 / SOD-001).
 
-## What I noticed
+## Findings summary
 
-The basic IAM structure is in place, but exception handling needs more discipline.
+- **IAM-F-001 — High:** Backup administrator MFA exception lacks complete formal compensating-control documentation.
+- **IAM-F-002 — High:** Finance AP User and Payment Approver roles create an SoD conflict for U-1006.
+- **IAM-F-003 — Medium:** One mover event exceeded the simulated access-change target window.
+- **IAM-F-004 — Medium:** CRM access removal following a role change remains pending validation.
+- **IAM-F-005 — Medium:** Finance AP access removal remains pending closure evidence.
 
-The two main examples are a privileged account without complete MFA evidence and a Finance role combination that creates a SoD conflict.
+SOD-002 is recorded as mitigated through second-person approval and role separation. SOD-003 and SOD-005 remain open at Medium risk; SOD-004 is recorded as a compatible role combination.
 
-There was also one mover event outside the simulated target and one access-removal request that still needed closure evidence.
+## Conclusion and next steps
 
-## Next step
+The simulated IAM environment has a defined governance foundation, but access exceptions, privileged MFA evidence, JML timeliness and SoD conflicts require remediation and follow-up validation.
 
-The fixes should be followed by another sample review. I would not close the findings only because the owner says the access was changed; I would keep the evidence showing the change and then verify it.
+Findings should remain open until the relevant access change or control improvement is supported by timestamped evidence and independently validated. Owner confirmation alone is not sufficient closure evidence.
 
-> All accounts, access decisions and evidence are fictional.
+> This is a simulated educational assessment, not a real audit or certification opinion.
