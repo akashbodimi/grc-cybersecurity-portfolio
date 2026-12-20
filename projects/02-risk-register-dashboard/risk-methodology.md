@@ -46,7 +46,7 @@ A risk statement should identify the cause or condition, the uncertain event, an
 | 17–25 | Critical | Immediate attention / escalation |
 
 - **Inherent risk:** likelihood × impact before considering treatment.
-- **Residual risk:** likelihood × impact after considering controls.
+- **Residual risk:** likelihood × impact after considering implemented controls whose design and operating effectiveness are supported by evidence. Planned or incomplete controls must not reduce residual risk.
 
 ## 5. Treatment options
 
@@ -110,6 +110,8 @@ Examples include:
 
 Thresholds are proposed illustrative starting points requiring risk-owner validation and formal approval. No actual KRI readings are represented. A KRI breach is an escalation signal, not by itself proof of control failure or a security incident.
 
+The KRI Definitions worksheet also records illustrative proposed measurement sources. Confirm the authoritative source, reporting population, extraction method, data owner and retention requirements before operational use; the listed systems are not claims of deployed tooling. For percentage-based or average-time indicators, if the denominator is zero, report N/A rather than 0% or 100%, and do not assign a Green/Amber/Red rating. Validate and document why the denominator is zero.
+
 ## 10. Evidence traceability
 
 The Evidence Register links evidence records to Risk IDs. It captures the artifact description, evidence type, evidence owner, collection date, review status, controlled location/reference, reviewer, review dates, and the control or KRI supported.
@@ -127,6 +129,7 @@ The workbook includes:
 - Optional revised target dates pending formal approval
 - Formula-driven inherent risk, residual risk and overdue indicators
 - Missing mandatory-field highlighting
+- KRI denominator handling and proposed measurement-source guidance
 - Warnings for incomplete approved acceptance records and invalid review-date sequencing
 
 Formula-driven fields should not be overwritten manually.
