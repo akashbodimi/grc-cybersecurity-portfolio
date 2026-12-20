@@ -2,14 +2,14 @@ Evidence ID,Vendor ID,Document / Evidence,Domain,Coverage,Reviewer Assessment,Ga
 EV-TP-001,V-001,ISO 27001 certificate,Governance,Current certification evidence,Supports baseline governance,None
 EV-TP-002,V-001,Independent assurance report,Security Assurance,Current reporting period,Supports operating control assertions,None
 EV-TP-003,V-001,Information Security Policy,Governance,Current policy,Supports policy governance,None
-EV-TP-004,V-001,Access Control Standard,Access Control,Current standard,Supports access-control policy but does not demonstrate configuration,Request evidence showing admin MFA configuration; SEC-02 / TPRF-001 / TPRA-001
+EV-TP-004,V-001,Access Control Standard,Access Control,Current standard,Supports access-control policy but does not demonstrate configuration,Request evidence showing admin MFA configuration; SEC-02 / TPRF-001 / ACT-TPR-001
 EV-TP-005,V-001,Vulnerability Management Policy,Vulnerability Management,Current policy,Supports process existence,Validate latest critical vulnerability SLA metrics
-EV-TP-006,V-001,Penetration Test Executive Summary,Penetration Testing,Referenced by questionnaire,Insufficient for review,Request the current executive summary or equivalent assurance; SEC-11 / TPRF-002 / TPRA-002
+EV-TP-006,V-001,Penetration Test Executive Summary,Penetration Testing,Referenced by questionnaire,Insufficient for review,Request the current executive summary or equivalent assurance; SEC-11 / TPRF-002 / ACT-TPR-002
 EV-TP-007,V-001,Incident Response Plan and Tabletop Summary,Incident Response,Current plan and recent exercise,Supports response readiness,None
 EV-TP-008,V-001,BCP/DR Test Summary,BCP/DR,Recent test summary,Supports continuity testing,None
-EV-TP-009,V-001,Subprocessor List,Privacy / Supply Chain,Current list,Supports inventory but not change governance,Request documented customer notification/change process; SEC-19 / TPRF-003 / TPRA-003
+EV-TP-009,V-001,Subprocessor List,Privacy / Supply Chain,Current list,Supports inventory but not change governance,Request documented customer notification/change process; SEC-19 / TPRF-003 / ACT-TPR-003
 EV-TP-010,V-001,Data Processing Agreement,Privacy,Current agreement,Supports privacy obligations,None
-EV-TP-011,V-001,Data Retention Statement,Privacy / Data Lifecycle,General statement only,Partially supports retention,Request defined retention periods for Northstar data; SEC-21 / TPRF-005 / TPRA-005
-EV-TP-012,V-001,Secure Deletion Procedure,Data Lifecycle,Not supplied,Control could not be validated,Request deletion procedure and sample certificate / attestation; SEC-22 / TPRF-004 / TPRA-004
+EV-TP-011,V-001,Data Retention Statement,Privacy / Data Lifecycle,General statement only,Partially supports retention,Request defined retention periods for Northstar data; SEC-21 / TPRF-005 / ACT-TPR-005
+EV-TP-012,V-001,Secure Deletion Procedure,Data Lifecycle,Not supplied,Control could not be validated,Request deletion procedure and sample certificate / attestation; SEC-22 / TPRF-004 / ACT-TPR-004
 EV-TP-013,V-001,Key Management Standard and Assurance Evidence,Key Management,Rotation described but detailed evidence not supplied,Partially supports key-management assertions,Request documented key access and rotation controls or mapped independent assurance; SEC-08; monitor as evidence follow-up, not a formal finding at this stage
 EV-TP-014,V-001,Fourth-Party Risk Procedure and Sample Assessment,Third-Party Management,Process described but sample evidence absent,Partially supports supplier-risk process,Request procedure and sample critical-supplier assessment; SEC-25; monitor as evidence follow-up, not a formal finding at this stage
