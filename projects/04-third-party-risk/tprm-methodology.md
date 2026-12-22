@@ -12,26 +12,38 @@ This methodology demonstrates a practical Third-Party Risk Management (TPRM) pro
 
 ## Inherent Risk Tiering
 
-Each vendor is assessed across five factors on a 1–5 scale. Use the definitions below as anchors; assign 2 or 4 when the exposure falls between the stated examples.
+Assess each vendor across five inherent-risk factors using a 1–5 scale. Score the exposure before considering the vendor's controls. Use the factor-specific anchors below; assign an intermediate score only where the documented exposure falls between the stated descriptions.
 
-| Factor | 1 | 3 | 5 |
-|---|---|---|---|
-| Data Sensitivity | Public / non-sensitive | Internal or limited personal data | Confidential, regulated or customer-sensitive data |
-| Access / Integration | No system access | Limited integration | Privileged, API or production access |
-| Business Criticality | Easily replaceable | Important to a process | Service outage materially affects operations |
-| Regulatory Exposure | Minimal | Contractual/privacy obligations | Material privacy, regulatory or contractual exposure |
-| Concentration / Dependency | Low dependency | Moderate dependency | High dependency or difficult replacement |
+### General 1–5 scale
 
-**Inherent Risk Score = sum of the five factor scores.** Minimum 5; maximum 25.
+| Score | Rating | General interpretation |
+|---:|---|---|
+| 1 | Very Low | Negligible exposure; limited or no meaningful impact |
+| 2 | Low | Limited exposure; impact is contained and manageable |
+| 3 | Moderate | Meaningful exposure requiring standard safeguards |
+| 4 | High | Significant exposure requiring enhanced safeguards |
+| 5 | Very High | Severe or extensive exposure with potentially material impact |
 
-| Score | Tier |
-|---:|---|
-| 5–9 | Low |
-| 10–16 | Medium |
-| 17–21 | High |
-| 22–25 | Critical |
+### Factor-specific scoring anchors
 
-Record a short rationale for every factor. Inherent risk describes exposure before considering the vendor's controls.
+| Factor | 1 — Very Low | 2 — Low | 3 — Moderate | 4 — High | 5 — Very High |
+|---|---|---|---|---|---|
+| Data Sensitivity | No confidential or customer data; public information only | Limited internal business data | Confidential business data or limited personal data | Sensitive personal, financial, or operational data at meaningful scale | Highly sensitive or regulated data; large-scale personal data; credentials, security telemetry, or critical production data |
+| Access / Integration | No system access or connectivity | Limited, isolated, read-only, or manual access | Scoped application integration or standard user access | Privileged access, production integration, or broad connectivity | Broad administrative/control-plane access, critical production connectivity, or ability to affect multiple systems |
+| Business Criticality | Convenience service; no material operational impact | Short disruption is tolerable; simple workaround exists | Material process impact, but service disruption is recoverable | Material impact on important operations or customer commitments | Threatens critical services, safety, material operations, or enterprise continuity |
+| Regulatory Exposure | No meaningful regulated-data or contractual compliance exposure | Limited contractual obligations or low regulatory relevance | Applicable privacy/security obligations with bounded scope | Significant regulated data, cross-border, audit, or contractual obligations | Extensive/high-impact regulated data, critical regulatory obligations, or material enforcement exposure |
+| Concentration / Dependency | Easily replaceable; no meaningful dependency | Several alternatives; low switching effort | Some switching effort or operational dependency | Limited alternatives, material switching effort, or significant dependency | Single/critical provider, difficult exit, high concentration, or severe lock-in |
+
+**Inherent Risk Score = sum of the five factor scores.** Minimum 5; maximum 25. Each factor is equally weighted.
+
+| Score | Tier | Minimum treatment expectation |
+|---:|---|---|
+| 5–9 | Low | Light-touch review, baseline checks, and periodic reassessment |
+| 10–16 | Medium | Standard due diligence; review evidence and track identified gaps |
+| 17–21 | High | Enhanced due diligence, remediation tracking, named risk owner, and approval before onboarding or material change |
+| 22–25 | Critical | Senior risk acceptance, enhanced monitoring, and explicit restrictions/approval before production access or sensitive-data processing |
+
+Record a short, evidence-based rationale for every factor. The inherent score represents exposure before considering the vendor's controls. Do not lower inherent scores based on control evidence; control effectiveness is considered during residual scoring.
 
 ## Due Diligence
 
