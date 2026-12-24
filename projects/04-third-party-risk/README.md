@@ -28,7 +28,7 @@ The company is **Northstar Cloud Services Pvt. Ltd.** and the vendor is **BluePe
 
 The simulated vendor was rated **23/25 (Critical)** for inherent risk because it has production integration, operational dependency and access to security-related data.
 
-Its factor-level residual assessment is also **23/25 (Critical)**. The current evidence does not support reducing any of the five exposure factors. The previous 18/25 score based on a blanket deduction has been withdrawn.
+The vendor's inherent and residual risk scores are both **23/25 (Critical)**. Following a factor-by-factor reassessment, the available evidence did not justify reducing any of the five risk-factor scores. Therefore, the residual risk remains Critical.
 
 BluePeak is restricted to sandbox testing with synthetic data and no production connectivity. Production access and real customer-data processing require risk treatment and explicit authorized approval.
 
