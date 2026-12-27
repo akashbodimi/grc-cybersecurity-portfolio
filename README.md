@@ -36,7 +36,7 @@ This approach demonstrates how GRC activities can be documented, evaluated, and 
 
 **Tools:** Microsoft Excel, GitHub, Markdown, and CSV-based documentation.
 
-**Frameworks and Standards:** ISO/IEC 27001:2022, NIST Cybersecurity Framework (CSF), NIST AI Risk Management Framework (AI RMF), and CIS Controls.
+**Framework Applied:** ISO/IEC 27001:2022.
 
 ## Project Deliverables
 
