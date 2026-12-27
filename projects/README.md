@@ -9,6 +9,3 @@ These are the eight GRC projects in this portfolio. All of them use fictional sc
 | 03 | [ITGC Control Testing](03-itgc-control-testing/) | ToD/ToE, sampling, evidence and findings | Completed |
 | 04 | [Third-Party Risk Management](04-third-party-risk/) | Vendor due diligence and residual risk | Completed |
 | 05 | [IAM Governance & Access Review](05-iam-governance/) | RBAC, JML, access reviews and SoD | Completed |
-| 06 | [DPDP / GDPR Privacy Readiness] | Data inventory, DPIA, rights and retention | Ongoing |
-| 07 | [Cloud GRC Assessment] | AWS shared responsibility and cloud controls | Ongoing |
-| 08 | [AI Governance Risk & Control Assessment]|AI risk, impact assessment and governance | Ongoing |
