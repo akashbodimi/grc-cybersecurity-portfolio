@@ -11,7 +11,7 @@ This portfolio contains simulated, lab-based projects designed to demonstrate ho
 | # | Project | Key Areas |
 |---|---|---|
 | 01 | [ISO 27001:2022 Gap Assessment](projects/01-iso27001-gap-assessment/) | ISMS, control assessment, evidence review, gap analysis, remediation |
-| 02 | [Cyber Risk Register & Dashboard](projects/02-risk-register-dashboard/) | Risk identification, risk scoring, treatment plans, KRIs/KPIs |
+| 02 | [Cyber Risk Register & Dashboard](projects/02-risk-register-dashboard/) | Risk identification, risk scoring, treatment plans, KRI Monitoring |
 | 03 | [ITGC Control Testing](projects/03-itgc-control-testing/) | Access management, change management, IT operations, audit testing |
 | 04 | [Third-Party Risk Management](projects/04-third-party-risk/) | Vendor due diligence, security assessments, residual risk, risk decisions |
 | 05 | [IAM Governance & Access Review](projects/05-iam-governance/) | RBAC, Joiner-Mover-Leaver, access reviews, segregation of duties |
