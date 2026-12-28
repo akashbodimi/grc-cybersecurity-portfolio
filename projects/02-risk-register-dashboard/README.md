@@ -1,9 +1,5 @@
 # Cyber Risk Register & Dashboard
 
-**Status:** Completed — simulated portfolio project  
-**Assessment period:** Q3 2026  
-**Reporting snapshot:** 20 December 2026
-
 ## Project overview
 
 This project demonstrates a structured approach to identifying, scoring, treating and monitoring cybersecurity and technology risks. The organization, **Northstar Cloud Services Pvt. Ltd.**, is fictional. The workbook contains 15 simulated risks across security and technology domains.
