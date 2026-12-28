@@ -1,9 +1,5 @@
 # ISO 27001:2022 Gap Assessment
 
-**Portfolio status:** Workpaper and documentation complete — simulated project  
-**Assessment period:** Q3 2026  
-**Reporting date for remediation tracking:** 19 December 2026
-
 ## What this project is
 
 This project demonstrates a simulated ISO/IEC 27001:2022 Annex A gap assessment for **Northstar Cloud Services Pvt. Ltd.**, a fictional SaaS organization. It follows a GRC workpaper flow: define scope, map selected controls, evaluate synthetic evidence descriptions, record material gaps, assess risks, document findings and plan remediation.
