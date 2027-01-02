@@ -14,6 +14,7 @@ The review covered AI risks, governance controls, impact assessment, human overs
 
 The project contains:
 
+- 5 AI systems
 - 7 AI risks
 - 9 governance controls
 - 10 evidence records
@@ -21,20 +22,28 @@ The project contains:
 
 The findings were:
 
-- 2 High: candidate-screening impact assessment and model validation
-- 2 Medium: human oversight evidence and provider change monitoring
-- 2 Low: AI policy rollout and drift-trigger testing
+- **2 High:** candidate-screening impact assessment and model validation
+- **2 Medium:** human-oversight evidence and provider change monitoring
+- **2 Low:** AI policy rollout and drift-trigger testing
+
+The Evidence Index has 10 records. Evidence status (Received, Partial or Missing) describes artifact availability and completeness; it does not by itself establish control effectiveness.
 
 ## What I noticed
 
-The higher-impact use case needs stronger evidence before production approval, especially around validation, stakeholder review and human oversight.
+The higher-impact candidate-screening use case needs stronger evidence before production approval, especially around validation, stakeholder review and human oversight.
 
-The same idea applies to the other AI systems: having a policy or inventory is useful, but the controls need to be checked and monitored after deployment too.
+The same principle applies to the other AI systems: having a policy or inventory is useful, but the controls need to be tested and monitored after deployment too.
+
+The monitoring plan for the forecasting model is documented, but the completed drift-trigger test is not retained. Accordingly, AI-GOV-09 is rated Needs Improvement for operating effectiveness and linked to finding AI-F-006.
 
 ## Next step
 
-I would use a formal pre-release review for higher-impact AI, then keep monitoring model changes, provider changes, performance and incidents.
+I would use a formal pre-release review for higher-impact AI, then continue monitoring model changes, provider changes, performance and incidents. Remediation actions should be validated with evidence before findings are closed.
 
-## Note
+## Regulatory Context
 
-NIST AI RMF, ISO/IEC 42001 concepts and the EU AI Act are used as reference points. This project is not a legal determination or conformity assessment.
+NIST AI RMF, ISO/IEC 42001 concepts and the EU AI Act are used as reference points. EU AI Act screening is use-case-specific and preliminary; this portfolio does not make a legal applicability determination or conformity assessment.
+
+## Snapshot Note
+
+This is a simulated Q3 2026 snapshot. Remediation target dates are scenario dates from 2026, and statuses are illustrative values from that snapshot—not live/current operational status. The dates and statuses must not be represented as actual current remediation progress.
