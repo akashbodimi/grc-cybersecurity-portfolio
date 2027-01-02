@@ -1,12 +1,13 @@
 # AI Governance Risk & Control Assessment
 
-**Status:** Completed — simulated project
+**Status:** Completed — simulated portfolio project  
+**Assessment snapshot:** Q3 2026
 
 ## What this project is
 
-I used a fictional SaaS company to look at how AI use cases can be governed from a risk and compliance point of view.
+I used a fictional SaaS company to demonstrate how AI use cases can be governed from a risk and compliance perspective.
 
-The project does not assume that every AI system carries the same level of risk. I screened the use cases first, then looked at data, human oversight, validation, third-party providers, monitoring and incident handling.
+The project does not assume that every AI system carries the same level of risk. I screened the use cases first, then considered data, human oversight, validation, third-party providers, monitoring and incident handling.
 
 ## Use cases
 
@@ -20,15 +21,13 @@ Five fictional AI systems are included:
 
 ## What I worked on
 
-- Built an AI inventory
-- Classified use cases
-- Created an AI risk register
-- Added governance and policy checks
-- Built a sample impact assessment
-- Created a model card for candidate screening
-- Reviewed evidence
-- Logged findings and remediation
-- Added monitoring and reassessment points
+- Built an AI inventory and use-case screening register
+- Created an AI risk register using impact × likelihood scoring
+- Mapped governance controls to NIST AI RMF functions
+- Built a sample impact assessment and candidate-screening model card
+- Reviewed evidence and documented evidence gaps
+- Logged findings and remediation actions
+- Defined monitoring and reassessment expectations
 
 ## Assessment flow
 
@@ -36,22 +35,37 @@ Five fictional AI systems are included:
 
 ## Key results
 
-The simulation covers **5 AI systems**, **7 risks** and **6 findings**.
+The simulation covers **5 AI systems**, **7 risks**, **9 governance controls**, **10 evidence records** and **6 findings**.
 
-The main gaps were around:
+The six findings comprise **2 High, 2 Medium and 2 Low** severity items. The main gaps relate to:
 
-- Impact-assessment evidence
-- Model validation
-- Human oversight
-- Third-party model/provider monitoring
+- Candidate-screening impact assessment and model validation
+- Human-oversight evidence for AI-assisted support responses
+- Ongoing third-party AI provider change monitoring
+- AI policy rollout evidence
+- Testing of a forecasting-model drift reassessment trigger
+
+The Evidence Index contains 10 records. Evidence statuses (Received, Partial and Missing) describe the availability and completeness of artifacts; they do not independently establish control effectiveness.
+
+## Risk scoring
+
+The Risk Register uses an internal **Impact (1–5) × Likelihood (1–5)** method. The AI Inventory's highest linked inherent risk score is taken from the maximum score of risks associated with each AI ID. Business criticality is recorded separately and is not used as a substitute for risk scoring.
 
 ## Frameworks referenced
 
-- NIST AI RMF
-- NIST AI RMF Generative AI Profile
-- ISO/IEC 42001 concepts
-- EU AI Act
-- Privacy and information-security controls
+- NIST AI Risk Management Framework (AI RMF) 1.0
+- NIST AI RMF Generative AI Profile, for relevant generative-AI use cases
+- ISO/IEC 42001:2023 concepts
+- EU AI Act use-case screening
+- Relevant privacy and information-security control concepts
+
+These are reference points for a simulated governance assessment. The project does not claim ISO/IEC 42001 certification or legal/regulatory compliance.
+
+## Snapshot and date limitation
+
+This is a simulated **Q3 2026** assessment. Remediation target dates shown in the tracker are scenario dates from 2026, and statuses represent the simulated assessment snapshot—not live or current operational status. They should not be interpreted as evidence that actions remain open today or were actually completed.
+
+EU AI Act screening is preliminary and use-case-specific. It is not a legal applicability determination; current requirements should be verified by qualified legal/regulatory reviewers before any real deployment.
 
 ## Files
 
@@ -71,4 +85,4 @@ The main gaps were around:
 
 **AI Governance · AI Risk · Model Governance · Impact Assessment · Human Oversight · AI Policy · Third-Party AI Risk · Monitoring · Remediation**
 
-> All systems, evidence, findings and decisions are fictional. This is a portfolio exercise, not a legal opinion or regulatory certification.
+> All systems, evidence, findings and decisions are fictional. This is a portfolio exercise, not a legal opinion, audit opinion or regulatory certification.
