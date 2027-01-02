@@ -7,5 +7,5 @@ EV-AI-005,AI-GOV-05,Human Oversight Procedure,Business Owner,Q3 2026,Partial,Dec
 EV-AI-006,AI-GOV-06,AI Incident Playbook,Security / Privacy,Q3 2026,Received,Escalation path documented
 EV-AI-007,AI-GOV-07,AI Provider Review,TPRM,Q3 2026,Partial,Ongoing change monitoring incomplete
 EV-AI-008,AI-GOV-08,AI Acceptable Use Policy,AI Governance,Q3 2026,Missing,Approval/training evidence pending
-EV-AI-009,AI-GOV-09,Monitoring Plan and Drift-Trigger Test,Model Owner,Q3 2026,Partial,Monitoring plan and reassessment triggers are documented; completed drift-trigger test evidence is not retained
+EV-AI-009,AI-GOV-09,Post-deployment Monitoring Plan,Model Owner,Q3 2026,Partial,Monitoring plan and reassessment triggers are documented; completed drift-trigger test evidence is not retained
 EV-AI-010,AI-GOV-03,Stakeholder Assessment,Privacy / HR,Q3 2026,Partial,Stakeholder mapping incomplete
